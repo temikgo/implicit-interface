@@ -1,0 +1,13 @@
+{
+  environment: {
+    GITEA_TOKEN: { from_secret: "GITEA_CI_USER_ACCESS_TOKEN" },
+    DISABLE_BUILD_CHECK: "true",
+    MPL_BUILD_TOOL: "tiny",
+    MPL_BUILD_SYSTEM_TAG: "develop",
+    PACKAGE_MANAGER_TAG: "develop",
+    COMMAND_TIMEOUT_SECONDS: 600,
+    PYTHONUNBUFFERED: 1,
+    DRONE_PIPELINES_MPL_BRANCH: "develop",
+    FETCH_DEPS_USING_TINY: "TRUE"
+  }
+}
